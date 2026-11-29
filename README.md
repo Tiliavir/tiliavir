@@ -43,16 +43,16 @@
   <summary>:zap: Recent GitHub Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#45](https://github.com/Tiliavir/allmend/pull/45) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
-2. ℹ️ Assigned PR [#45](https://github.com/Tiliavir/allmend/pull/45) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
-3. 💪 Opened PR [#45](https://github.com/Tiliavir/allmend/pull/45) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
-4. 🎉 Merged PR [#44](https://github.com/Tiliavir/allmend/pull/44) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
-5. 🎉 Merged PR [#43](https://github.com/Tiliavir/allmend/pull/43) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
-6. ℹ️ Assigned PR [#44](https://github.com/Tiliavir/allmend/pull/44) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
-7. 💪 Opened PR [#44](https://github.com/Tiliavir/allmend/pull/44) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
-8. 🎉 Merged PR [#226](https://github.com/Tiliavir/feschtkaessle/pull/226) in [Tiliavir/feschtkaessle](https://github.com/Tiliavir/feschtkaessle)
-9. ℹ️ Assigned PR [#43](https://github.com/Tiliavir/allmend/pull/43) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
-10. 💪 Opened PR [#43](https://github.com/Tiliavir/allmend/pull/43) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
+1. ℹ️ Assigned PR [#1351](https://github.com/Tiliavir/mvw-website/pull/1351) in [Tiliavir/mvw-website](https://github.com/Tiliavir/mvw-website)
+2. 💪 Opened PR [#1351](https://github.com/Tiliavir/mvw-website/pull/1351) in [Tiliavir/mvw-website](https://github.com/Tiliavir/mvw-website)
+3. ℹ️ Assigned PR [#1350](https://github.com/Tiliavir/mvw-website/pull/1350) in [Tiliavir/mvw-website](https://github.com/Tiliavir/mvw-website)
+4. 💪 Opened PR [#1350](https://github.com/Tiliavir/mvw-website/pull/1350) in [Tiliavir/mvw-website](https://github.com/Tiliavir/mvw-website)
+5. 🎉 Merged PR [#60](https://github.com/Tiliavir/haken/pull/60) in [Tiliavir/haken](https://github.com/Tiliavir/haken)
+6. ℹ️ Assigned PR [#60](https://github.com/Tiliavir/haken/pull/60) in [Tiliavir/haken](https://github.com/Tiliavir/haken)
+7. 💪 Opened PR [#60](https://github.com/Tiliavir/haken/pull/60) in [Tiliavir/haken](https://github.com/Tiliavir/haken)
+8. ℹ️ Unassigned issue [#167](https://github.com/baloise/open-source/issues/167) in [baloise/open-source](https://github.com/baloise/open-source)
+9. ℹ️ Unassigned issue [#42](https://github.com/baloise/digital-signature/issues/42) in [baloise/digital-signature](https://github.com/baloise/digital-signature)
+10. ℹ️ Unassigned issue [#72](https://github.com/baloise/digital-signature/issues/72) in [baloise/digital-signature](https://github.com/baloise/digital-signature)
 <!--END_SECTION:activity-->
 
 </details>
