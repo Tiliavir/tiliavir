@@ -43,16 +43,16 @@
   <summary>:zap: Recent GitHub Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#689](https://github.com/Tiliavir/rezepte/pull/689) in [Tiliavir/rezepte](https://github.com/Tiliavir/rezepte)
-2. 🎉 Merged PR [#63](https://github.com/Tiliavir/haken/pull/63) in [Tiliavir/haken](https://github.com/Tiliavir/haken)
-3. ℹ️ Assigned PR [#63](https://github.com/Tiliavir/haken/pull/63) in [Tiliavir/haken](https://github.com/Tiliavir/haken)
-4. 💪 Opened PR [#63](https://github.com/Tiliavir/haken/pull/63) in [Tiliavir/haken](https://github.com/Tiliavir/haken)
-5. 🎉 Merged PR [#23](https://github.com/Tiliavir/ordnig/pull/23) in [Tiliavir/ordnig](https://github.com/Tiliavir/ordnig)
-6. 💪 Opened PR [#23](https://github.com/Tiliavir/ordnig/pull/23) in [Tiliavir/ordnig](https://github.com/Tiliavir/ordnig)
-7. 🎉 Merged PR [#1374](https://github.com/Tiliavir/mvw-website/pull/1374) in [Tiliavir/mvw-website](https://github.com/Tiliavir/mvw-website)
-8. 🎉 Merged PR [#1373](https://github.com/Tiliavir/mvw-website/pull/1373) in [Tiliavir/mvw-website](https://github.com/Tiliavir/mvw-website)
-9. 🎉 Merged PR [#1372](https://github.com/Tiliavir/mvw-website/pull/1372) in [Tiliavir/mvw-website](https://github.com/Tiliavir/mvw-website)
-10. 🎉 Merged PR [#1371](https://github.com/Tiliavir/mvw-website/pull/1371) in [Tiliavir/mvw-website](https://github.com/Tiliavir/mvw-website)
+1. 🎉 Merged PR [#63](https://github.com/Tiliavir/allmend/pull/63) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
+2. ℹ️ Assigned PR [#63](https://github.com/Tiliavir/allmend/pull/63) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
+3. 💪 Opened PR [#63](https://github.com/Tiliavir/allmend/pull/63) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
+4. 🎉 Merged PR [#61](https://github.com/Tiliavir/allmend/pull/61) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
+5. 🎉 Merged PR [#62](https://github.com/Tiliavir/allmend/pull/62) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
+6. ℹ️ Assigned PR [#62](https://github.com/Tiliavir/allmend/pull/62) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
+7. 💪 Opened PR [#62](https://github.com/Tiliavir/allmend/pull/62) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
+8. ℹ️ Assigned PR [#61](https://github.com/Tiliavir/allmend/pull/61) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
+9. 💪 Opened PR [#61](https://github.com/Tiliavir/allmend/pull/61) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
+10. 🎉 Merged PR [#59](https://github.com/Tiliavir/allmend/pull/59) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
 <!--END_SECTION:activity-->
 
 </details>
