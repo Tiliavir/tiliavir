@@ -43,16 +43,16 @@
   <summary>:zap: Recent GitHub Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#63](https://github.com/Tiliavir/allmend/pull/63) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
-2. ℹ️ Assigned PR [#63](https://github.com/Tiliavir/allmend/pull/63) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
-3. 💪 Opened PR [#63](https://github.com/Tiliavir/allmend/pull/63) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
-4. 🎉 Merged PR [#61](https://github.com/Tiliavir/allmend/pull/61) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
-5. 🎉 Merged PR [#62](https://github.com/Tiliavir/allmend/pull/62) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
-6. ℹ️ Assigned PR [#62](https://github.com/Tiliavir/allmend/pull/62) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
-7. 💪 Opened PR [#62](https://github.com/Tiliavir/allmend/pull/62) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
-8. ℹ️ Assigned PR [#61](https://github.com/Tiliavir/allmend/pull/61) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
-9. 💪 Opened PR [#61](https://github.com/Tiliavir/allmend/pull/61) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
-10. 🎉 Merged PR [#59](https://github.com/Tiliavir/allmend/pull/59) in [Tiliavir/allmend](https://github.com/Tiliavir/allmend)
+1. 🎉 Merged PR [#35](https://github.com/Tiliavir/ordnig/pull/35) in [Tiliavir/ordnig](https://github.com/Tiliavir/ordnig)
+2. ℹ️ Assigned PR [#35](https://github.com/Tiliavir/ordnig/pull/35) in [Tiliavir/ordnig](https://github.com/Tiliavir/ordnig)
+3. 💪 Opened PR [#35](https://github.com/Tiliavir/ordnig/pull/35) in [Tiliavir/ordnig](https://github.com/Tiliavir/ordnig)
+4. 🎉 Merged PR [#34](https://github.com/Tiliavir/ordnig/pull/34) in [Tiliavir/ordnig](https://github.com/Tiliavir/ordnig)
+5. ℹ️ Assigned PR [#34](https://github.com/Tiliavir/ordnig/pull/34) in [Tiliavir/ordnig](https://github.com/Tiliavir/ordnig)
+6. 💪 Opened PR [#34](https://github.com/Tiliavir/ordnig/pull/34) in [Tiliavir/ordnig](https://github.com/Tiliavir/ordnig)
+7. 🎉 Merged PR [#33](https://github.com/Tiliavir/ordnig/pull/33) in [Tiliavir/ordnig](https://github.com/Tiliavir/ordnig)
+8. ℹ️ Assigned PR [#33](https://github.com/Tiliavir/ordnig/pull/33) in [Tiliavir/ordnig](https://github.com/Tiliavir/ordnig)
+9. 💪 Opened PR [#33](https://github.com/Tiliavir/ordnig/pull/33) in [Tiliavir/ordnig](https://github.com/Tiliavir/ordnig)
+10. 🎉 Merged PR [#32](https://github.com/Tiliavir/ordnig/pull/32) in [Tiliavir/ordnig](https://github.com/Tiliavir/ordnig)
 <!--END_SECTION:activity-->
 
 </details>
