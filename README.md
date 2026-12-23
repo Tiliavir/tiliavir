@@ -13,7 +13,8 @@ I prefer simple software: few dependencies, open standards, and data that stays 
 - [mvw-search-index](https://github.com/Tiliavir/mvw-search-index) – client-side search for static websites
 - [Rezepte](https://tiliavir.github.io/rezepte/) – our recipe collection (German)
 
-I also look after the websites of my [wind band](https://www.mv-wollbach.de) and my [village](https://www.wollbach.info).
+I also look after the websites of my [wife](https://www.janine-lindenmann.de), who runs her own business as a celebrant,
+my [wind band](https://www.mv-wollbach.de) and my [village](https://www.wollbach.info).
 
 ## Offline
 
