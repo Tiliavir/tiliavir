@@ -1,6 +1,6 @@
 # Markus Lindenmann
 
-Domain Architect for Enterprise Content Management at [Helvetia](https://www.helvetia-baloise.com/) in Basel.
+Domain Architect for Capture and Archive at [Helvetia](https://www.helvetia-baloise.com/) in Basel.
 I come from Java, C# and TypeScript; my own projects are mostly Go and plain TypeScript.
 
 I prefer simple software: few dependencies, open standards, and data that stays with its owner.
@@ -19,4 +19,4 @@ I also look after the websites of my [wind band](https://www.mv-wollbach.de) and
 
 French horn, cooking, dancing, and bonsai with varying success.
 
-[LinkedIn](https://www.linkedin.com/in/markus-lindenmann/) · [Instagram](https://instagram.com/tiliavir_)
+[LinkedIn](https://www.linkedin.com/in/markus-lindenmann/)
